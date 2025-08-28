@@ -1,0 +1,336 @@
+
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Simple Navigation</title>
+    <style>
+       
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 0;
+            scroll-behavior: smooth; 
+        }
+h2 {
+    font-size: 50px;        
+    font-family: 'Lucida Handwriting', sans-serif; 
+    font-weight: 700;        
+    color: white;            
+    text-align: center;      
+}
+
+        /* Navigation Bar */
+        .navbar {
+            background-color: #333;
+            padding: 10px 0;
+            text-align: center;
+            position: fixed;
+            width: 100%;
+            top: 0;
+            left: 0;
+        }
+
+        .navbar a {
+            color: white;
+            text-decoration: none;
+            padding: 14px 20px;
+            display: inline-block;
+        }
+
+        .navbar a:hover {
+            background-color: #575757;
+        }
+
+        /* Sections */
+        section {
+            padding: 100px;
+            height: 100vh; /* Full screen height */
+        }
+
+        #home { background-color: blue; }
+        #about { background-color: red; }
+        #services { background-color: yellow; }
+        #contact { background-color: green; }
+		#GALLERY { background-color: pink; }
+        #Credits { background-color: aqua; }
+
+        /* Add space for fixed navbar */
+		
+.spacer {
+      height: 50px;
+        }
+		
+.photo-table {
+    margin: 0 auto;               /* center the table */
+    border-spacing: 20px;         /* space between pictures */
+    text-align: center;           
+    color: white;                 /* caption color */
+    font-size: 20px;
+    font-family: 'Lucida Handwriting', cursive;
+}	
+	.photo-table2 {
+                
+    border-spacing: 20px;         /* space between pictures */
+    text-align: left;          
+    color: white;                
+    font-size: 20px;
+    font-family: 'Lucida Handwriting', cursive;
+}
+
+.photo-table2 img {
+    width: 211px;
+    height: 211px;
+    object-fit: cover;            
+    border-radius: 10px;          /* rounded corners */
+    box-shadow: 0 4px 8px rgba(0,0,0,0.3);
+}
+.photo-table img {
+    width: 250px;
+    height: 280px;
+    object-fit: cover;            /* keeps ratio nice */
+    border-radius: 10px;          /* rounded corners */
+    box-shadow: 0 4px 8px rgba(0,0,0,0.3); /* soft shadow */
+}
+.name {
+    font-size: 30px;           /* big like a main heading */
+    font-weight: bold;
+    color: light blue;             /* bright color stands out */
+    text-shadow: 2px 2px 5px black; /* glowing/shadow effect */
+    font-family: 'Papyrus', Fantasy;
+    margin: 10px 0;
+    text-transform: uppercase; /* makes it look like a title */
+}
+.huf {
+    font-size: 18px;           
+    font-weight: bold;
+    color:green;             
+    text-shadow: 2px 2px 5px black; 
+    font-family: 'Garamond', Serif;
+    margin: 10px 0;
+    text-transform: uppercase; 
+}
+
+    </style>
+</head>
+<body>
+
+    <!-- Navigation Bar -->
+    <div class="navbar">
+        <a href="#home">Home</a>
+        <a href="#about">Information</a>
+        <a href="#services">Rumour</a>
+        <a href="#contact">Contact</a>
+		<a href="#GALLERY">GALLERY</a>
+        <a href="#Credits">Credits</a>
+    </div>
+
+    <!-- Spacer to prevent content from hiding behind navbar -->
+    <div class="spacer"></div>
+
+    <!-- Sections -->
+<section id="home">
+    <h2>Introducing THE GURLS</h2>
+    <table class="photo-table">
+        <tr>
+            <td><img src="faz.jpg" alt="Faz"width="250" Height="250"></td>
+            <td><img src="FIT2.jpg" alt="Fit"width="250" Height="250"></td>
+            <td><img src="FATIN2.jpg" alt="Fatin"width="250" Height="250"></td>
+            <td><img src="pina2.jpg" alt="Pina"width="250" Height="250"></td>
+            <td><img src="tut.jpg" alt="Tut"width="250" Height="250"></td>
+        </tr>
+        <tr>
+            <td>Faz</td>
+            <td>Fit</td>
+            <td>Fatin</td>
+            <td>Pina</td>
+            <td>Tut</td>
+        </tr>
+    </table>
+</section>
+
+	
+    <section id="about"><h2>About Section</h2>
+	 <table class="photo-table">
+        <tr>
+            <td><img src="faz.jpg" alt="Faz"width="250" Height="250"></td>
+            <td><img src="FIT2.jpg" alt="Fit"width="250" Height="250"></td>
+            <td><img src="FATIN2.jpg" alt="Fatin"width="250" Height="250"></td>
+            <td><img src="pina2.jpg" alt="Pina"width="250" Height="250"></td>
+            <td><img src="tut.jpg" alt="Tut"width="250" Height="250"></td>
+        </tr>
+        <tr>
+    <td><h3 class="name">Faz</h3></td>
+    <td><h3 class="name">Fit</h3></td>
+    <td><h3 class="name">Fatin</h3></td>
+    <td><h3 class="name">Pina</h3></td>
+    <td><h3 class="name">Tut</h3></td>
+</tr>
+     <tr>
+            <td>19 Y'O</td>
+            <td>19 Y'O</td>
+            <td>19 Y'O</td>
+            <td>19 Y'O</td>
+            <td>19 Y'O</td>
+        </tr>
+		  <tr>
+            <td>female</td>
+            <td>female</td>
+            <td>female</td>
+            <td>female</td>
+            <td>female</td>
+        </tr>
+		
+		<tr>
+            <td>160+</td>
+            <td>155+</td>
+            <td>155+</td>
+            <td>160+</td>
+            <td>160+</td>
+        </tr>
+		
+		<tr>
+            <td>available(but try harder) </td>
+            <td>maybe available</td>
+            <td>pursuing someone</td>
+            <td>just broke up</td>
+            <td>all status</td>
+        </tr>
+    </table>
+	
+	</section>
+	
+    <section id="services"><h2>rumour Section</h2>
+	 <table class="photo-table2">
+        <tr>
+            <td><img src="faz.jpg" alt="Faz"width="250" Height="250"></td>
+			<td><h3 class="huf">😂 Faz is a **certified sleeping champion**. 
+			She can nap in cars,classrooms, weddings, and probably even in the middle of a horror movie.
+			Warning: do not disturb, or you’ll face “The Look™.”</td>
+			<td><img src="pina2.jpg" alt="Pina"width="250" Height="250"></td>
+			<td><h3 class="huf">📱 pina is a **professional phone scroller**. 
+			She can reply “haha” in 0.5 seconds but will leave you on read for serious messages.
+			TikTok algorithm fears her power.</td>
+			
+			</tr>
+			
+		 <tr>	 
+		 <td><img src="FIT2.jpg" alt="Fit"width="250" Height="250"></td>
+		 <td><h3 class="huf">💃 fit is the **unofficial drama factory**. 
+		 Every day comes with a free episode of her soap opera: “Who Ate My Snack?” 
+		 or “Why Is My Cat Ignoring Me?” Stay tuned for season 99.</td>
+		 
+		 <td><img src="tut.jpg" alt="Tut"width="250" Height="250"></td>
+		 <td><h3 class="huf">🎤 Tut is the **karaoke master of chaos**.
+		 She sings every song like it’s the grand finale of a concert,
+		 with volume set to destroy eardrums. Neighbors clap… but not always for 
+		 the right reasons.</td>
+		 
+		 <tr> 
+		 
+		 <td><img src="FATIN2.jpg" alt="Fatin"width="250" Height="250"></td>
+		  <td><h3 class="huf">🍕 Fatin is known as the **pizza terminator**. 
+		  She doesn’t share food — not even a single pepperoni. 
+		  Rumor says she once fought with her reflection because 
+		  the pizza looked too good.</td>
+		 </tr>
+    </td>
+			</table>
+	</section>
+	
+    <section id="contact"><h2>Contact Section</h2>
+	<table>
+  <tr>
+    <td><img src="faz.jpg" width="250" height="200"></td>
+    <td><img src="FIT2.jpg" width="250" height="200"></td>
+    <td><img src="FATIN2.jpg" width="250" height="200"></td>
+    <td><img src="pina2.jpg" width="250" height="200"></td>
+    <td><img src="tut.jpg" width="250" height="200"></td>
+  </tr>
+
+  <tr>
+    <td><h3 class="name">Faz</h3></td>
+    <td><h3 class="name">Fit</h3></td>
+    <td><h3 class="name">Fatin</h3></td>
+    <td><h3 class="name">Pina</h3></td>
+    <td><h3 class="name">Tut</h3></td>
+  </tr>
+
+  <tr>
+    <td class="desc">
+      😂 Faz is a **certified sleeping champion**.  
+      <br><b>Phone:</b> 012-000-FAZzzz  
+      <br><b>Email:</b> fazzzzz@snooze.com  
+      <br><b>Specialty:</b> Power naps longer than your WiFi connection.  
+    </td>
+    
+    <td class="desc">
+      🍕 Fit is known as the **pizza terminator**.  
+      <br><b>Phone:</b> 013-PI-ZZAAA  
+      <br><b>Email:</b> donttouch@myfood.com  
+      <br><b>Specialty:</b> Eating your slice before you blink.  
+    </td>
+    
+    <td class="desc">
+      📱 Fatin is a **professional phone scroller**.  
+      <br><b>Phone:</b> 014-READ-LEFT  
+      <br><b>Email:</b> haha@ghostmail.com  
+      <br><b>Specialty:</b> Replying “ok” after 7 business days.  
+    </td>
+    
+    <td class="desc">
+      💃 Pina is the **unofficial drama factory**.  
+      <br><b>Phone:</b> 015-OMG-WHYME  
+      <br><b>Email:</b> soapqueen@dailyepisodes.tv  
+      <br><b>Specialty:</b> Turning a lost pen into a Netflix season.  
+    </td>
+    
+    <td class="desc">
+      🎤 Tut is the **karaoke master of chaos**.  
+      <br><b>Phone:</b> 016-LA-LALAA  
+      <br><b>Email:</b> loudvoice@earbreak.com  
+      <br><b>Specialty:</b> Breaking glass with high notes (and hearts with low ones).  
+    </td>
+  </tr>
+</table>
+</section>
+    <section id="GALLERY"><h2>GALLERY Section</h2> <table class="photo-table">
+        <tr>
+            <td><img src="faz.jpg" alt="Faz"width="250" Height="250"></td>
+            <td><img src="FIT2.jpg" alt="Fit"width="250" Height="250"></td>
+            <td><img src="FATIN2.jpg" alt="Fatin"width="250" Height="250"></td>
+            <td><img src="pina2.jpg" alt="Pina"width="250" Height="250"></td>
+            <td><img src="tut.jpg" alt="Tut"width="250" Height="250"></td>
+        </tr>
+		 <tr>
+            <td><img src="faz2.jpg" alt="Faz"width="250" Height="250"></td>
+            <td><img src="FIT5.jpg" alt="Fit"width="250" Height="250"></td>
+            <td><img src="FATIN3.jpg" alt="Fatin"width="250" Height="250"></td>
+            <td><img src="PINA3.jpg" alt="Pina"width="250" Height="250"></td>
+            <td><img src="TUT3.jpg" alt="Tut"width="250" Height="250"></td>
+        </tr>
+		 <tr>
+            <td><img src="FAZ5.jpg" alt="Faz"width="250" Height="250"></td>
+            <td><img src="fit.jpg" alt="Fit"width="250" Height="250"></td>
+            <td><img src="fatin.jpg" alt="Fatin"width="250" Height="250"></td>
+            <td><img src="pina.jpg" alt="Pina"width="250" Height="250"></td>
+            <td><img src="TUT1.jpg" alt="Tut"width="250" Height="250"></td>
+        </tr>
+    
+    </table></section>
+    <section id="Credits" style="background-color: black; color: white; padding: 50px; text-align: center;">
+  <h2 style="font-size: 40px; font-family: 'Lucida Handwriting', cursive;">🌟 Credits 🌟</h2>
+
+  <marquee behavior="scroll" direction="up" scrollamount="3" style="height: 300px; font-size: 20px; margin-top: 20px;">
+    <p><b>Faz</b> – certified sleeping champion 🍪<br>📞 012-1111111 | 📧 faz@thegurls.com</p><br>
+    <p><b>Fit</b> – pizza terminator 😂<br>📞 012-2222222 | 📧 fit@thegurls.com</p><br>
+    <p><b>Fatin</b> – professional phone scroller 🎤<br>📞 012-3333333 | 📧 fatin@thegurls.com</p><br>
+    <p><b>Pina</b> –unofficial drama factory 🎭<br>📞 012-4444444 | 📧 pina@thegurls.com</p><br>
+    <p><b>Tut</b> –karaoke master of chaos 💅<br>📞 012-5555555 | 📧 tut@thegurls.com</p><br>
+  </marquee>
+
+  <p style="margin-top: 20px; font-style: italic;">✨ Without them, this page would just be... normal ✨</p>
+	<marquee>
+	</section>
+</body>
+</html>
